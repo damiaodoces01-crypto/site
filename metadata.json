@@ -1,0 +1,6 @@
+{
+  "name": "DM Flash Logística",
+  "description": "Apresentação profissional e simulador de entregas expressas para a DM Flash Logística em São Paulo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
